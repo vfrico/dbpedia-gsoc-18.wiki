@@ -14,3 +14,6 @@ The RML graph can be obtained on this URI: [http://mappings.dbpedia.org/server/m
 
 All this process should be repeated for each language.
 
+To generate the CSV that the web application needs, we need to run a Java application that will make queries to the virtuoso endpoint to find annotations and to collect different metrics used to train the classifier. This project, whose main work was done by [N. Mihindukulasooriya](https://github.com/nandana) can be found here: [https://github.com/vfrico/dbpedia-gsoc-18/tree/master/inconsistents-mappings](https://github.com/vfrico/dbpedia-gsoc-18/tree/master/inconsistents-mappings). The parameters to modify should be found on the README of the project.
+
+The output of this program is a CSV file that can be directly loaded on web application database.
